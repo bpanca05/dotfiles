@@ -6,6 +6,8 @@ builtin = "history-watch"
 
 [history]
 exclude = ["*.bak", "*.save"]
+git_name = "Berlian Panca"
+git_email = "berlianpanca05@gmail.com"
 
 [dotfiles]
 "~/.config/Equicord/settings" = { mode = "track" }
