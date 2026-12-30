@@ -12,7 +12,6 @@ git_email = "berlianpanca05@gmail.com"
 [dotfiles]
 "~/.config/Equicord/settings" = { mode = "track" }
 "~/.config/Equicord/themes" = { mode = "track" }
-"~/.config/SilentSDDM" = { mode = "track" }
 "~/.config/alacritty" = { mode = "track" }
 "~/.config/bat" = { mode = "track" }
 "~/.config/equibop/themes" = { mode = "track" }
@@ -20,16 +19,16 @@ git_email = "berlianpanca05@gmail.com"
 "~/.config/ghostty" = { mode = "track" }
 "~/.config/kitty" = { mode = "track" }
 "~/.config/mise" = { mode = "track" }
-"~/.config/panel-colorizer" = { mode = "track" }
 "~/.config/spicetify/Themes/text" = { mode = "track" }
 "~/.config/starship.toml" = { mode = "track" }
 "~/.local/share/color-schemes" = { mode = "track" }
 "~/.local/share/fonts/HexaMono" = { mode = "track" }
 "~/.local/share/fonts/InterCustom" = { mode = "track" }
-"~/.local/share/plasma/plasmoids/luisbocanegra.panel.colorizer" = { mode = "track" }
 "~/.local/share/plasma/plasmoids/org.dhruv8sh.kara" = { mode = "track" }
 "~/.local/share/plasma/plasmoids/org.kde.separator" = { mode = "track" }
 "~/.local/share/plasma/plasmoids/plasmusic-toolbar" = { mode = "track" }
 "~/.tmux.conf" = { mode = "track" }
 "~/.zimrc" = { mode = "track" }
 "~/.zshrc" = { mode = "track" }
+"~/.config/zellij/config.kdl" = { mode = "track" }
+"~/.config/zellij/themes" = { mode = "track"}

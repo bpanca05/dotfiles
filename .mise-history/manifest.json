@@ -20,12 +20,6 @@
       "variants": []
     },
     {
-      "path": "home/.config/SilentSDDM",
-      "autosave": true,
-      "encrypt": false,
-      "variants": []
-    },
-    {
       "path": "home/.config/alacritty",
       "autosave": true,
       "encrypt": false,
@@ -62,12 +56,6 @@
       "variants": []
     },
     {
-      "path": "home/.config/panel-colorizer",
-      "autosave": true,
-      "encrypt": false,
-      "variants": []
-    },
-    {
       "path": "home/.config/spicetify/Themes/text",
       "autosave": true,
       "encrypt": false,
@@ -75,6 +63,18 @@
     },
     {
       "path": "home/.config/starship.toml",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/zellij/config.kdl",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/zellij/themes",
       "autosave": true,
       "encrypt": false,
       "variants": []
@@ -93,12 +93,6 @@
     },
     {
       "path": "home/.local/share/fonts/InterCustom",
-      "autosave": true,
-      "encrypt": false,
-      "variants": []
-    },
-    {
-      "path": "home/.local/share/plasma/plasmoids/luisbocanegra.panel.colorizer",
       "autosave": true,
       "encrypt": false,
       "variants": []
