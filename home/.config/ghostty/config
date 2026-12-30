@@ -1,0 +1,35 @@
+cursor-style-blink = false
+cursor-style = bar
+# custom-shader = shaders/cursor_blaze-alt.glsl
+custom-shader-animation = false
+
+gtk-titlebar = false
+gtk-wide-tabs = false
+
+# Set custom terminal width and height in terminal cells (columns/rows)
+window-width = 180
+window-height = 50
+
+
+mouse-hide-while-typing = true
+
+shell-integration = detect
+shell-integration-features = sudo, no-cursor
+quit-after-last-window-closed = false
+
+#theme = Gruvbox Material Dark
+theme = Rose Pine
+#theme = Wez
+
+font-family = HexaMono
+font-size = 14
+font-feature = "-liga, -calt, -dlig"
+
+window-decoration = auto
+unfocused-split-opacity = 0.9
+gtk-single-instance = false
+# copy-on-select = clipboard
+
+keybind = alt+3=unbind
+keybind = alt+digit_3=unbind
+keybind = shift+enter=text:\r

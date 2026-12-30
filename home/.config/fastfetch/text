@@ -1,0 +1,16 @@
+#!/bin/bash
+counter_file="/tmp/word_index.txt"
+
+# words=( "Kill" "We Are" )
+words=( "sad" "mad" "feel alright" )
+
+if [[ -f "$counter_file" ]]; then
+  index=$(<"$counter_file")
+else
+  index=0
+fi
+
+echo "Make me ${words[$index]}."
+index=$(( (index + 1) % ${#words[@]} ))
+echo "$index" > "$counter_file"
+
