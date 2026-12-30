@@ -104,6 +104,12 @@
       "variants": []
     },
     {
+      "path": "home/.local/share/plasma/plasmoids/org.dhruv8sh.kara",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.local/share/plasma/plasmoids/org.kde.separator",
       "autosave": true,
       "encrypt": false,

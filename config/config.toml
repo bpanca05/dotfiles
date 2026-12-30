@@ -25,6 +25,7 @@ exclude = ["*.bak", "*.save"]
 "~/.local/share/fonts/HexaMono" = { mode = "track" }
 "~/.local/share/fonts/InterCustom" = { mode = "track" }
 "~/.local/share/plasma/plasmoids/luisbocanegra.panel.colorizer" = { mode = "track" }
+"~/.local/share/plasma/plasmoids/org.dhruv8sh.kara" = { mode = "track" }
 "~/.local/share/plasma/plasmoids/org.kde.separator" = { mode = "track" }
 "~/.local/share/plasma/plasmoids/plasmusic-toolbar" = { mode = "track" }
 "~/.tmux.conf" = { mode = "track" }
