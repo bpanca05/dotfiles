@@ -149,7 +149,8 @@
   "exclude": [
     "*.bak",
     "*.save",
-    "~/.local/share/color-schemes/RosePineContrast.colors "
+    "~/.local/share/color-schemes/RosePineContrast.colors ",
+    "~/.local/share/color-schemes/RosePineContrast.colors"
   ],
   "recipients": [],
   "permissions": {
@@ -159,7 +160,6 @@
     "home/.config/kitty/kitty.conf": 384,
     "home/.local/share/color-schemes/GruvboxMaterialDark.colors": 384,
     "home/.local/share/color-schemes/RosePine.colors": 384,
-    "home/.local/share/color-schemes/RosePineContrast.colors": 384,
     "home/.zimrc": 384,
     "home/.zshrc": 384
   }
