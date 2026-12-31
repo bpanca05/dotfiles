@@ -5,7 +5,7 @@ java = "temurin-21.0.13+9.0.LTS"
 builtin = "history-watch"
 
 [history]
-exclude = ["*.bak", "*.save", "~/.local/share/color-schemes/RosePineContrast.colors ", "~/.local/share/color-schemes/RosePineContrast.colors"]
+exclude = ["*.bak", "*.save"]
 git_name = "Berlian Panca"
 git_email = "berlianpanca05@gmail.com"
 

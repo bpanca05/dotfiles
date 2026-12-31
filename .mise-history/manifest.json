@@ -148,9 +148,7 @@
   ],
   "exclude": [
     "*.bak",
-    "*.save",
-    "~/.local/share/color-schemes/RosePineContrast.colors ",
-    "~/.local/share/color-schemes/RosePineContrast.colors"
+    "*.save"
   ],
   "recipients": [],
   "permissions": {
