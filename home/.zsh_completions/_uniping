@@ -1,0 +1,72 @@
+#compdef uniping
+#
+# Zsh completion for uniping. Install it on your fpath:
+#
+#   uniping --completions zsh > "${fpath[1]}/_uniping"
+#
+# or source this file and register the function yourself:
+#
+#   source /path/to/_uniping && compdef _uniping uniping
+
+_uniping_targets() {
+    # Keep a per-target PROTO:// scheme intact while completing the address.
+    compset -P '*://'
+    if [[ $PREFIX == *:* ]]; then
+        compset -P '*:'
+        _ports
+    else
+        _hosts
+    fi
+}
+
+_uniping_payload() {
+    case $PREFIX in
+        dns:*)
+            compset -P 'dns:'
+            _hosts
+            return
+            ;;
+        hex:*|text:*)
+            # Free-form; nothing useful to suggest.
+            return
+            ;;
+    esac
+
+    local -a specs
+    specs=(
+        'empty:send an empty datagram'
+        'dns:send a DNS A query for example.com'
+        'dns\:HOST:send a DNS A query for HOST'
+        'hex\:BYTES:send raw bytes given as hex'
+        'text\:STRING:send a literal string ({seq} expands)'
+    )
+    _describe -t payloads 'UDP payload' specs
+}
+
+_uniping() {
+    _arguments -s \
+        '(-h --help)'{-h,--help}'[Print this help]' \
+        '(-V --version)'{-V,--version}'[Print version]' \
+        '--proto=[Protocol to ping with]:protocol:(tcp udp icmp)' \
+        '--udp-payload=[UDP payload per probe]:payload:_uniping_payload' \
+        '(-f --file)'{-f,--file}'[Read targets from a file (- for stdin); may be repeated]:file:_files' \
+        '(-c --count)'{-c,--count}'[Rounds per target, 0 = infinite until Ctrl-C]:count:_message "rounds (0 = infinite)"' \
+        '(-i --interval)'{-i,--interval}'[Seconds between rounds]:seconds:_message "seconds, e.g. 1.0"' \
+        '(-W --timeout)'{-W,--timeout}'[Per-probe timeout in seconds]:seconds:_message "seconds, e.g. 2.0"' \
+        '(-p --jobs)'{-p,--jobs}'[Max concurrent probes, 0 = one task per target]:jobs:_message "concurrent probes"' \
+        '--failures-only[Hide successful probes; show failures and summary]' \
+        '(-q --quiet)'{-q,--quiet}'[Hide successes and the header]' \
+        '--success-only[Hide failed probes; show successes and summary]' \
+        '--tui[Full-screen live dashboard]' \
+        '--rtt-warn=[Dashboard RTT warning threshold (ms)]:milliseconds:_message "milliseconds"' \
+        '--rtt-crit=[Dashboard RTT critical threshold (ms)]:milliseconds:_message "milliseconds"' \
+        '--loss-crit=[Dashboard loss threshold (percent)]:percent:_message "percent loss"' \
+        '--export=[Write per-probe results and summary on run end]:file:_files' \
+        '--no-color[Disable colored output]' \
+        '--completions=[Print a shell completion script and exit]:shell:(zsh)' \
+        '*:target:_uniping_targets'
+}
+
+if [ "$funcstack[1]" = "_uniping" ]; then
+    _uniping "$@"
+fi

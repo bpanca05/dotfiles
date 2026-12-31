@@ -15,6 +15,7 @@ git_email = "berlianpanca05@gmail.com"
 "~/.config/alacritty" = { mode = "track" }
 "~/.config/bat" = { mode = "track" }
 "~/.config/equibop/themes" = { mode = "track" }
+"~/.config/equibop/settings" = { mode = "track" }
 "~/.config/fastfetch" = { mode = "track" }
 "~/.config/ghostty" = { mode = "track" }
 "~/.config/kitty" = { mode = "track" }
@@ -32,3 +33,4 @@ git_email = "berlianpanca05@gmail.com"
 "~/.zshrc" = { mode = "track" }
 "~/.config/zellij/config.kdl" = { mode = "track" }
 "~/.config/zellij/themes" = { mode = "track"}
+"~/.zsh_completions" = { mode = "track" }

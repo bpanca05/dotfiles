@@ -32,6 +32,12 @@
       "variants": []
     },
     {
+      "path": "home/.config/equibop/settings",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.config/equibop/themes",
       "autosave": true,
       "encrypt": false,
@@ -123,6 +129,12 @@
     },
     {
       "path": "home/.zimrc",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.zsh_completions",
       "autosave": true,
       "encrypt": false,
       "variants": []
